@@ -1,0 +1,3 @@
+odoo
+openupgradelib
+psycopg2-binary
