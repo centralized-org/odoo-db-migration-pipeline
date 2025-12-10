@@ -1,0 +1,9 @@
+version: '3.9'
+services:
+  migration:
+    build: .
+    container_name: odoo_migration
+    volumes:
+      - ./logs:/app/logs
+    environment:
+      - DB_NAME=ngxsu_testing_db_2210_18_demo
